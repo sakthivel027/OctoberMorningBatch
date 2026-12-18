@@ -1,5 +1,5 @@
 //D10JavaClass.java files added
-#JavaCodes:3_Fibbonacci_series
+//#JavaCodes:3_Fibbonacci_series
 public class Fibbonacci{
  public static void main(String[] args){
 	int n = 10,num1=0,num2=1;
