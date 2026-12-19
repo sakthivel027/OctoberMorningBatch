@@ -1,1 +1,19 @@
-Add D6TypeScript.ts files
+//Add D6TypeScript.ts files
+public class LoginPage {
+
+    WebDriver driver;
+
+    By username = By.id("username");
+    By password = By.id("password");
+    By loginButton = By.id("login");
+
+    public LoginPage(WebDriver driver) {
+        this.driver = driver;
+    }
+
+    public void login(String user, String pass) {
+        driver.findElement(username).sendKeys(user);
+        driver.findElement(password).sendKeys(pass);
+        driver.findElement(loginButton).click();
+    }
+}
